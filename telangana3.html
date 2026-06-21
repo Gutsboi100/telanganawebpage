@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Telangana | Landmarks, Festivals & Cuisine</title>
+    <style>
+        /* CSS Reset & Variable Setup */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f7f9fc;
+            color: #2d3436;
+            line-height: 1.7;
+        }
+
+        /* Hero Header */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.picxy.com/cache/2020/4/12/b57ebf5eebf7ce83626eeda6db61dc48.jpg') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 140px 20px;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+        }
+
+        header p {
+            font-size: 1.4rem;
+            max-width: 800px;
+            margin: 0 auto;
+            font-weight: 300;
+        }
+
+        /* Container Layout */
+        .container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 25px;
+        }
+
+        section {
+            margin-bottom: 80px;
+        }
+
+        h2 {
+            font-size: 2.6rem;
+            color: #1a252f;
+            border-bottom: 4px solid #e74c3c;
+            padding-bottom: 15px;
+            margin-bottom: 45px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Responsive Grid System */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 30px;
+            flex-grow: 1;
+        }
+
+        .card-content h3 {
+            font-size: 1.6rem;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .card-content p {
+            font-size: 1rem;
+            color: #57606f;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        /* Bullet Points List Styling */
+        .highlights {
+            list-style: none;
+            border-top: 1px dashed #dcdde1;
+            padding-top: 15px;
+        }
+
+        .highlights li {
+            font-size: 0.95rem;
+            color: #2f3640;
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .highlights li::before {
+            content: "🔶";
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 0.85rem;
+        }
+
+        /* Footer Customization */
+        footer {
+            background-color: #1a252f;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 1.1rem;
+            border-top: 6px solid #e74c3c;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.8rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Header Banner -->
+    <header>
+        <h1>Vibrant Telangana</h1>
+        <p>A comprehensive visual journey through the heritage monuments, spiritual festivals, and rich flavors of India's golden state.</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- Landmarks Section -->
+        <section id="landmarks">
+            <h2>Historical & Architectural Landmarks</h2>
+            <div class="grid">
+                
+                <!-- Landmark 1: Charminar -->
+                <div class="card">
+                    <img src="https://images.picxy.com/cache/2020/4/12/b57ebf5eebf7ce83626eeda6db61dc48.jpg" alt="Charminar Monument, Hyderabad">
+                    <div class="card-content">
+                        <h3>The Majestic Charminar</h3>
+                        <p>The legendary Charminar stands beautifully illuminated right in the buzzing heart of old Hyderabad. Commissioned in 1591 by Sultan Muhammad Quli Qutb Shah to celebrate the eradication of a devastating plague, this phenomenal monument is world-famous for its majestic four arches and 56-meter-high grand minars. Blending intricate Indo-Islamic aesthetics with classical Persian patterns, it represents the foundational blueprint of the city. Today, it stands as an enduring global icon for Telangana heritage, keeping watch over historical local bangle bazaars filled with unparalleled cultural energy and continuous life.</p>
+                        <ul class="highlights">
+                            <li>Built using fine granite, lime, mortar, and pulverized marble.</li>
+                            <li>Contains a scenic mosque located on the top floor.</li>
+                            <li>Surrounded by the globally famous Laad Bazaar market.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Landmark 2: Warangal Arch -->
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/A_torana%2C_gate_to_sacred_precinct%2C_Warangal_Fort_Park_and_Museum%2C_Telangana%2C_India_-_8.jpg" alt="Kakatiya Kala Thoranam, Warangal">
+                    <div class="card-content">
+                        <h3>Kakatiya Kala Thoranam</h3>
+                        <p>The iconic Kakatiya Kala Thoranam is a giant stone archway standing amid the historic ruins of the 12th-century Warangal Fort. Carved flawlessly out of a single massive rock pillar under the reign of the royal Kakatiya Dynasty, it exhibits intricate reliefs depicting native birds, mythical animals, and traditional floral panels. The portal symbolizes timeless structural symmetry and ancient architectural prowess. As a mark of great respect for this historic kingdom, the Telangana state government proudly adopted this stone archway as its official state emblem, celebrating its heritage of independent local leadership and artistic genius.</p>
+                        <ul class="highlights">
+                            <li>Carved extensively from massive, heavy basalt stones.</li>
+                            <li>Functions as the primary design motif for Telangana state branding.</li>
+                            <li>Partially ruined but stands completely un-reinforced over centuries.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Landmark 3: Golconda Fort -->
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR9jaNI4VaBT7IQRZwwRS_iqnd67cqBePxvKxv5HJn6gkb4-Tv9YYXWXmy2bEqukiJ3wQx915SUKe6Nblk" alt="Golconda Fort, Hyderabad">
+                    <div class="card-content">
+                        <h3>Golconda Fort</h3>
+                        <p>Rising dramatically over the western horizon of Hyderabad, the legendary Golconda Fort is an engineering marvel known worldwide for its acoustic defenses and diamond trade history. Originally constructed out of mud by the Kakatiyas, it was transformed into an unbreakable granite stronghold by the Qutb Shahi kings during the 16th century. A handclap under the entry dome can be clearly heard at the highest palace point a kilometer away, serving as a historic warning system. The surrounding vaults stored world-famous gems, including the legendary Hope and Koh-i-Noor diamonds, establishing its global wealth status.</p>
+                        <ul class="highlights">
+                            <li>Famous for phenomenal acoustic warning systems.</li>
+                            <li>Source of the world's most legendary historical diamonds.</li>
+                            <li>Features an inner curtain wall stretching across 10 kilometers.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Landmark 4: Ramappa Temple -->
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTQDCOu5QehMuDXm5jvZ1CDNcvIOMeCZQEalMeJicDItWJR4AGThvypFk3uO3cKAojZB8E7KN9VV0M9dhs" alt="Ramappa UNESCO Temple, Palampet">
+                    <div class="card-content">
+                        <h3>Rudreshwara (Ramappa) UNESCO Temple</h3>
+                        <p>Tucked away in Palampet forest, the ancient Rudreshwara Temple—commonly known as Ramappa Temple—stands out as Telangana's first UNESCO World Heritage site. Built in 1213 AD by general Recharla Rudra, it is uniquely named after its chief sculptor, Ramappa, rather than the deity. The structure showcases engineering feats like a sandbox foundation and special lightweight bricks that float easily on water, protecting the structure from major earthquakes. Its dark basalt rock bracket carvings showcase dancing figures crafted with fluid movements and lifelike details, showcasing the brilliant heights of medieval Kakatiyan temple art and engineering mastery.</p>
+                        <ul class="highlights">
+                            <li>Honored globally as an active UNESCO World Heritage Site.</li>
+                            <li>Constructed meticulously using unique floating porous bricks.</li>
+                            <li>Features highly polished, mirror-like black basalt sculptures.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Landmark 5: Qutb Shahi Tombs -->
+                <div class="card">
+                    <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcR_KRVYuhrZ9dHObJH3iUogDFF8vYOe7bJiUnMLxvO227FdYb98FvWSI0tq2dA3UZMkvC0B0Zr1cqHcbmI" alt="Qutb Shahi Tombs, Hyderabad">
+                    <div class="card-content">
+                        <h3>The Qutb Shahi Tombs</h3>
+                        <p>Set inside the serene Ibrahim Bagh gardens near Golconda, the grand Qutb Shahi Tombs represent an expansive necropolis dedicated to the founding rulers of Hyderabad. Built over generations throughout the 16th and 17th centuries, these structures combine Persian onion domes with structural Hindu stonework platforms. Each tomb features stone galleries, pointed arches, and delicate plaster carvings. These massive tombs highlight the cultural and artistic mix that defined the kingdom, offering visitors a peaceful walk through royal history and architectural evolution away from the city's busy lanes.</p>
+                        <ul class="highlights">
+                            <li>Burial ground for an entire historic ruling dynasty.</li>
+                            <li>Blends classical Persian architecture with native Hindu designs.</li>
+                            <li>Surrounded by beautifully landscaped heritage garden plots.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Festivals Section -->
+        <section id="festivals">
+            <h2>Vibrant Cultural Festivals</h2>
+            <div class="grid">
+                
+                <!-- Festival 1: Bathukamma -->
+                <div class="card">
+                    <img src="https://th-i.thgim.com/public/incoming/lg94gt/article70181861.ece/alternates/FREE_1200/004_Bathukamma%20celebrations.jpg" alt="Bathukamma Floral Flower Festival Arrangement">
+                    <div class="card-content">
+                        <h3>Bathukamma Flower Festival</h3>
+                        <p>The annual Bathukamma festival is a colorful, multi-day floral celebration observed proudly by women across Telangana during the autumn season. Representing life and natural cycles, women arrange native wild flowers like Gunugu and Tangedu into layered, pyramid-like structures. These floral stacks symbolize life, healing, and nature's abundance. Participants dress in traditional silk sarees, gather in circles, and sing historical folk songs that pass down stories of community life. This festival celebrates a deep connection with nature and concludes with the peaceful immersion of these organic flower arrangements into local rivers and lakes.</p>
+                        <ul class="highlights">
+                            <li>Celebrated primarily using seasonal, local wild medicinal flowers.</li>
+                            <li>Celebrates the deep, timeless bond between humans and ecology.</li>
+                            <li>Features distinct rhythmic circle dances and native folk songs.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Festival 2: Bonalu -->
+                <div class="card">
+                    <img src="https://utsav.gov.in/public/uploads/event_picture_image/event_3486/1750058382488751247.jpg" alt="Bonalu Festival offering to Goddess">
+                    <div class="card-content">
+                        <h3>The Energetic Bonalu</h3>
+                        <p>The vibrant Bonalu festival is a traditional thanksgiving celebration honoring Goddess Mahakali during the monsoon season. Women balance decorated clay or brass pots on their heads as offerings. Known as 'Bonam', these pots contain cooked rice, milk, jaggery, and curd, cleanly decorated with fresh neem leaves and turmeric. Accompanied by local drum beats and the energetic dances of Potharajus, the community joins together in a lively procession to the temple. This festival brings the streets to life with devotion, unity, and a shared pride in Telangana's cultural identity.</p>
+                        <ul class="highlights">
+                            <li>Observed across twin cities during the sacred month of Ashada.</li>
+                            <li>Features the legendary protective character dances of Potharaju.</li>
+                            <li>Offers special food cooked cleanly in traditional earthenware.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Festival 3: Medaram Jatara -->
+                <div class="card">
+                    <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcR4OCInEbnLCpg38aQlvuC9oWwdCKgJS1pMnxoj4UgdLfTlTup00MOCWqJt7YxgZHgCx-qUpCtoBU3LivA" alt="Sammakka Saralamma Jatara Crowd Medaram">
+                    <div class="card-content">
+                        <h3>Sammakka Saralamma Medaram Jatara</h3>
+                        <p>Held deep within the Tadvai forests of Mulugu district, the biennial Sammakka Saralamma Jatara is the largest tribal congregation in the world, drawing millions of pilgrims. This gathering honors the historic fight of a brave mother and daughter duo who stood up against unjust taxes levied by rulers centuries ago. Free from rigid temple scripts or orthodox idols, devotees worship sacred logs under ancient trees, offering jaggery equal to their body weight as an offering. It stands as a unique celebration of tribal identity, equality, and resistance, filling the forest with deep spiritual devotion.</p>
+                        <ul class="highlights">
+                            <li>The single largest tribal congregation gathering in the world.</li>
+                            <li>Devotees offer pure jaggery, referred to locally as gold.</li>
+                            <li>Commemorates an ancient struggle against unfair state taxes.</li>
+                            <li>Celebrated every two years in remote woodland reserves.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Festival 4: Peerla Panduga -->
+                <div class="card">
+                    <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcT5YJurdAlKGwJJfeAFy8U4g_bhy3ky6G_-IdZaGKUcS4vJghMRFKkKyIWEVSrTxkHN-oVSHM_UytlggJA" alt="Peerla Panduga Festival Procession">
+                    <div class="card-content">
+                        <h3>Peerla Panduga (Sufi Harmony)</h3>
+                        <p>Peerla Panduga is a unique festival of communal harmony celebrated across Telangana, corresponding with Muharram. Observed by both Hindu and Muslim communities, particularly across rural districts, it commemorates the sacrifices made at the historic Battle of Karbala. Devotees carry relics called 'Alams' or 'Peelu' in large public processions, singing moving folk laments and walking across charcoal fire pits to show devotion. This festival reflects the state's inclusive Sufi-Deccani roots, bridging religious lines as communities gather in shared memory and respect.</p>
+                        <ul class="highlights">
+                            <li>A beautiful example of shared Hindu-Muslim cultural participation.</li>
+                            <li>Features grand processions carrying royal metal 'Alam' standards.</li>
+                            <li>Celebrated with traditional rural folk songs and fire walks.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Culinary Treasures Section -->
+        <section id="cuisine">
+            <h2>The Culinary Treasures</h2>
+            <div class="grid">
+                
+                <!-- Food Item 1: Biryani -->
+                <div class="card">
+                    <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcT4Os0R5jIQjhyLSdBX7K_6pvTXnU2ns_v4a3xnV8vwpXq4Rtq7rE7yiZhVAToEL2qWiwbcXLMK5GPnG84" alt="Hyderabadi Dum Biryani">
+                    <div class="card-content">
+                        <h3>Hyderabadi Dum Biryani</h3>
+                        <p>The globally acclaimed Hyderabadi Dum Biryani is a culinary masterwork fine-tuned inside the royal kitchens of the Nizams. This intricate method slow-cooks aromatic long-grain basmati rice and tender, raw marinated meat together inside a tightly sealed heavy copper pot using wheat dough. Known as 'Dum cooking', this captures every drop of flavorful spice moisture, infusing the entire dish with complex trails of saffron, ghee, mint, and fresh fried onions. It remains the crown jewel of festive banquets, offering a perfect balance of fragrant heat and royal culinary heritage across all communities.</p>
+                        <ul class="highlights">
+                            <li>Prepared using the classic slow-steaming 'Kacchi Yakhni' technique.</li>
+                            <li>Perfectly pairs with sour curd Raita and spicy Mirchi ka Salan.</li>
+                            <li>Served as the definitive primary meal for major local festivals.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Food Item 2: Native Curries -->
+                <div class="card">
+                    <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTdY7eG9UEFxcWkRRrQgMLf7MOiPKnZn2Cq4CJI7xu05wxdQgca7368OYIT32exBIYwRUUWEKRwxfFL7rk" alt="Mirchi ka Salan Curry">
+                    <div class="card-content">
+                        <h3>Authentic Curries & Salans</h3>
+                        <p>Telangana's traditional curries are celebrated for their bold, rustic spice levels and signature tangy profiles. A premier example is 'Mirchi ka Salan
